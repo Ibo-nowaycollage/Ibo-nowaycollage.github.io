@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/ibo-nowaycollage) ·  · your.ibrahimfaker67email@example.com
+📫 [GitHub](https://github.com/ibo-nowaycollage) ·
 
 ---
 
